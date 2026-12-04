@@ -4,11 +4,11 @@ plugins {
 }
 
 android {
-    namespace = "com._2511500005.mahasiswa"
+    namespace = "com.p2511500005.mahasiswa"
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "com._2511500005.mahasiswa"
+        applicationId = "com.p2511500005.mahasiswa"
         minSdk = 24
         targetSdk = 35
         versionCode = 1

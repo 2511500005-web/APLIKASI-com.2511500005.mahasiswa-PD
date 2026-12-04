@@ -2,6 +2,8 @@ R_DEF: Internal format may change without notice
 local
 id btnBatal
 id btnCari
+id btnEdit
+id btnHapus
 id btnReset
 id btnSimpan
 id btnTambah
@@ -16,10 +18,12 @@ id tilNama
 id tilNim
 id tvConnectionStatus
 id tvEmpty
+id tvIdInfo
 id tvJudul
 id tvJurusan
 id tvNama
 id tvNim
+layout activity_edit_mahasiswa
 layout activity_main
 layout activity_tambah_mahasiswa
 layout dialog_form_mahasiswa

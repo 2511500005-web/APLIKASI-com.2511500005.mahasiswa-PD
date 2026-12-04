@@ -1,6 +1,6 @@
 # Aplikasi Data Mahasiswa (Android + PHP REST API)
 
-Package: `com._2511500005.mahasiswa`
+Package: `com.p2511500005.mahasiswa`
 Backend memakai SQLite, jadi tidak perlu MySQL, phpMyAdmin, ataupun import SQL.
 
 ## Struktur
@@ -33,7 +33,7 @@ Jika `php` tidak dikenali, jalankan dengan path lengkap, misalnya:
 
 ## 3. Atur alamat server
 
-File: `app/src/main/java/com/_2511500005/mahasiswa/api/ApiConfig.kt`
+File: `app/src/main/java/com/p2511500005/mahasiswa/api/ApiConfig.kt`
 
 - Emulator Android Studio: `BASE_URL = "http://10.0.2.2:8080/"` (sudah diatur).
 - HP fisik: cek IP laptop dengan perintah `ipconfig`, lalu ganti BASE_URL, misalnya `"http://192.168.1.10:8080/"`. HP dan laptop harus satu Wi-Fi.

@@ -1,9 +1,9 @@
 -- Merging decision tree log ---
 manifest
-ADDED from C:\laragon\www\com.2511500005.mahasiswa\app\src\main\AndroidManifest.xml:2:1-32:12
-INJECTED from C:\laragon\www\com.2511500005.mahasiswa\app\src\main\AndroidManifest.xml:2:1-32:12
-INJECTED from C:\laragon\www\com.2511500005.mahasiswa\app\src\main\AndroidManifest.xml:2:1-32:12
-INJECTED from C:\laragon\www\com.2511500005.mahasiswa\app\src\main\AndroidManifest.xml:2:1-32:12
+ADDED from C:\laragon\www\com.2511500005.mahasiswa\app\src\main\AndroidManifest.xml:2:1-38:12
+INJECTED from C:\laragon\www\com.2511500005.mahasiswa\app\src\main\AndroidManifest.xml:2:1-38:12
+INJECTED from C:\laragon\www\com.2511500005.mahasiswa\app\src\main\AndroidManifest.xml:2:1-38:12
+INJECTED from C:\laragon\www\com.2511500005.mahasiswa\app\src\main\AndroidManifest.xml:2:1-38:12
 MERGED from [androidx.databinding:viewbinding:8.13.2] C:\Users\melvy\.gradle\caches\8.13\transforms\c4c0be145b190b10438e0c3deffebac6\transformed\viewbinding-8.13.2\AndroidManifest.xml:2:1-7:12
 MERGED from [com.google.android.material:material:1.12.0] C:\Users\melvy\.gradle\caches\8.13\transforms\0fd9e7e99486e9029a03028bb6560583\transformed\material-1.12.0\AndroidManifest.xml:17:1-24:12
 MERGED from [androidx.appcompat:appcompat-resources:1.7.0] C:\Users\melvy\.gradle\caches\8.13\transforms\394602b9894832a0a489bb18d0cf5ccd\transformed\appcompat-resources-1.7.0\AndroidManifest.xml:2:1-7:12
@@ -67,8 +67,8 @@ ADDED from C:\laragon\www\com.2511500005.mahasiswa\app\src\main\AndroidManifest.
 	android:name
 		ADDED from C:\laragon\www\com.2511500005.mahasiswa\app\src\main\AndroidManifest.xml:5:22-76
 application
-ADDED from C:\laragon\www\com.2511500005.mahasiswa\app\src\main\AndroidManifest.xml:7:5-30:19
-INJECTED from C:\laragon\www\com.2511500005.mahasiswa\app\src\main\AndroidManifest.xml:7:5-30:19
+ADDED from C:\laragon\www\com.2511500005.mahasiswa\app\src\main\AndroidManifest.xml:7:5-36:19
+INJECTED from C:\laragon\www\com.2511500005.mahasiswa\app\src\main\AndroidManifest.xml:7:5-36:19
 MERGED from [com.google.android.material:material:1.12.0] C:\Users\melvy\.gradle\caches\8.13\transforms\0fd9e7e99486e9029a03028bb6560583\transformed\material-1.12.0\AndroidManifest.xml:22:5-20
 MERGED from [com.google.android.material:material:1.12.0] C:\Users\melvy\.gradle\caches\8.13\transforms\0fd9e7e99486e9029a03028bb6560583\transformed\material-1.12.0\AndroidManifest.xml:22:5-20
 MERGED from [androidx.constraintlayout:constraintlayout:2.0.1] C:\Users\melvy\.gradle\caches\8.13\transforms\3372160f311631b96cd746f3784d9529\transformed\constraintlayout-2.0.1\AndroidManifest.xml:9:5-20
@@ -101,7 +101,7 @@ MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\melvy\.gradle\cach
 		ADDED from C:\laragon\www\com.2511500005.mahasiswa\app\src\main\AndroidManifest.xml:12:9-47
 	android:usesCleartextTraffic
 		ADDED from C:\laragon\www\com.2511500005.mahasiswa\app\src\main\AndroidManifest.xml:13:9-44
-activity#com._2511500005.mahasiswa.MainActivity
+activity#com.p2511500005.mahasiswa.MainActivity
 ADDED from C:\laragon\www\com.2511500005.mahasiswa\app\src\main\AndroidManifest.xml:15:9-22:20
 	android:exported
 		ADDED from C:\laragon\www\com.2511500005.mahasiswa\app\src\main\AndroidManifest.xml:17:13-36
@@ -117,7 +117,7 @@ category#android.intent.category.LAUNCHER
 ADDED from C:\laragon\www\com.2511500005.mahasiswa\app\src\main\AndroidManifest.xml:20:17-77
 	android:name
 		ADDED from C:\laragon\www\com.2511500005.mahasiswa\app\src\main\AndroidManifest.xml:20:27-74
-activity#com._2511500005.mahasiswa.TambahMahasiswaActivity
+activity#com.p2511500005.mahasiswa.TambahMahasiswaActivity
 ADDED from C:\laragon\www\com.2511500005.mahasiswa\app\src\main\AndroidManifest.xml:24:9-28:58
 	android:parentActivityName
 		ADDED from C:\laragon\www\com.2511500005.mahasiswa\app\src\main\AndroidManifest.xml:28:13-55
@@ -127,6 +127,16 @@ ADDED from C:\laragon\www\com.2511500005.mahasiswa\app\src\main\AndroidManifest.
 		ADDED from C:\laragon\www\com.2511500005.mahasiswa\app\src\main\AndroidManifest.xml:26:13-37
 	android:name
 		ADDED from C:\laragon\www\com.2511500005.mahasiswa\app\src\main\AndroidManifest.xml:25:13-52
+activity#com.p2511500005.mahasiswa.EditMahasiswaActivity
+ADDED from C:\laragon\www\com.2511500005.mahasiswa\app\src\main\AndroidManifest.xml:30:9-34:58
+	android:parentActivityName
+		ADDED from C:\laragon\www\com.2511500005.mahasiswa\app\src\main\AndroidManifest.xml:34:13-55
+	android:label
+		ADDED from C:\laragon\www\com.2511500005.mahasiswa\app\src\main\AndroidManifest.xml:33:13-43
+	android:exported
+		ADDED from C:\laragon\www\com.2511500005.mahasiswa\app\src\main\AndroidManifest.xml:32:13-37
+	android:name
+		ADDED from C:\laragon\www\com.2511500005.mahasiswa\app\src\main\AndroidManifest.xml:31:13-50
 uses-sdk
 INJECTED from C:\laragon\www\com.2511500005.mahasiswa\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
 INJECTED from C:\laragon\www\com.2511500005.mahasiswa\app\src\main\AndroidManifest.xml
@@ -255,7 +265,7 @@ ADDED from [androidx.core:core:1.13.1] C:\Users\melvy\.gradle\caches\8.13\transf
 		ADDED from [androidx.core:core:1.13.1] C:\Users\melvy\.gradle\caches\8.13\transforms\3c12d6900d063611d30e71f3550dfa0f\transformed\core-1.13.1\AndroidManifest.xml:24:9-44
 	android:name
 		ADDED from [androidx.core:core:1.13.1] C:\Users\melvy\.gradle\caches\8.13\transforms\3c12d6900d063611d30e71f3550dfa0f\transformed\core-1.13.1\AndroidManifest.xml:23:9-81
-permission#com._2511500005.mahasiswa.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+permission#com.p2511500005.mahasiswa.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
 ADDED from [androidx.core:core:1.13.1] C:\Users\melvy\.gradle\caches\8.13\transforms\3c12d6900d063611d30e71f3550dfa0f\transformed\core-1.13.1\AndroidManifest.xml:22:5-24:47
 	android:protectionLevel
 		ADDED from [androidx.core:core:1.13.1] C:\Users\melvy\.gradle\caches\8.13\transforms\3c12d6900d063611d30e71f3550dfa0f\transformed\core-1.13.1\AndroidManifest.xml:24:9-44
@@ -265,7 +275,7 @@ uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
 ADDED from [androidx.core:core:1.13.1] C:\Users\melvy\.gradle\caches\8.13\transforms\3c12d6900d063611d30e71f3550dfa0f\transformed\core-1.13.1\AndroidManifest.xml:26:5-97
 	android:name
 		ADDED from [androidx.core:core:1.13.1] C:\Users\melvy\.gradle\caches\8.13\transforms\3c12d6900d063611d30e71f3550dfa0f\transformed\core-1.13.1\AndroidManifest.xml:26:22-94
-uses-permission#com._2511500005.mahasiswa.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+uses-permission#com.p2511500005.mahasiswa.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
 ADDED from [androidx.core:core:1.13.1] C:\Users\melvy\.gradle\caches\8.13\transforms\3c12d6900d063611d30e71f3550dfa0f\transformed\core-1.13.1\AndroidManifest.xml:26:5-97
 	android:name
 		ADDED from [androidx.core:core:1.13.1] C:\Users\melvy\.gradle\caches\8.13\transforms\3c12d6900d063611d30e71f3550dfa0f\transformed\core-1.13.1\AndroidManifest.xml:26:22-94

@@ -1,7 +1,7 @@
 {
     "logs": [
         {
-            "outputFile": "com._2511500005.mahasiswa.app-mergeDebugResources-32:/values/values.xml",
+            "outputFile": "com.p2511500005.mahasiswa.app-mergeDebugResources-32:/values/values.xml",
             "map": [
                 {
                     "source": "C:\\Users\\melvy\\.gradle\\caches\\8.13\\transforms\\ae4212ad2dc343aa08990d6ac68713c4\\transformed\\recyclerview-1.3.2\\res\\values\\values.xml",
