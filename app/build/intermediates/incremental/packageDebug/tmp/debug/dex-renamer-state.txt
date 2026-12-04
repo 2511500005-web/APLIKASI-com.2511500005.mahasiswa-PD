@@ -1,11 +1,11 @@
-#Fri Dec 04 17:10:41 WIB 2026
-base.0=C\:\\laragon\\www\\com.2511500005.mahasiswa\\app\\build\\intermediates\\dex\\debug\\mergeExtDexDebug\\classes.dex
-base.1=C\:\\laragon\\www\\com.2511500005.mahasiswa\\app\\build\\intermediates\\dex\\debug\\mergeProjectDexDebug\\0\\classes.dex
-base.2=C\:\\laragon\\www\\com.2511500005.mahasiswa\\app\\build\\intermediates\\dex\\debug\\mergeProjectDexDebug\\2\\classes.dex
-base.3=C\:\\laragon\\www\\com.2511500005.mahasiswa\\app\\build\\intermediates\\dex\\debug\\mergeProjectDexDebug\\4\\classes.dex
-base.4=C\:\\laragon\\www\\com.2511500005.mahasiswa\\app\\build\\intermediates\\dex\\debug\\mergeProjectDexDebug\\5\\classes.dex
-base.5=C\:\\laragon\\www\\com.2511500005.mahasiswa\\app\\build\\intermediates\\dex\\debug\\mergeProjectDexDebug\\8\\classes.dex
-base.6=C\:\\laragon\\www\\com.2511500005.mahasiswa\\app\\build\\intermediates\\dex\\debug\\mergeExtDexDebug\\classes2.dex
+#Fri Dec 04 17:50:57 WIB 2026
+base.0=C\:\\laragon\\www\\com.p2511500005.mahasiswa\\app\\build\\intermediates\\dex\\debug\\mergeExtDexDebug\\classes.dex
+base.1=C\:\\laragon\\www\\com.p2511500005.mahasiswa\\app\\build\\intermediates\\dex\\debug\\mergeProjectDexDebug\\0\\classes.dex
+base.2=C\:\\laragon\\www\\com.p2511500005.mahasiswa\\app\\build\\intermediates\\dex\\debug\\mergeProjectDexDebug\\2\\classes.dex
+base.3=C\:\\laragon\\www\\com.p2511500005.mahasiswa\\app\\build\\intermediates\\dex\\debug\\mergeProjectDexDebug\\4\\classes.dex
+base.4=C\:\\laragon\\www\\com.p2511500005.mahasiswa\\app\\build\\intermediates\\dex\\debug\\mergeProjectDexDebug\\5\\classes.dex
+base.5=C\:\\laragon\\www\\com.p2511500005.mahasiswa\\app\\build\\intermediates\\dex\\debug\\mergeProjectDexDebug\\8\\classes.dex
+base.6=C\:\\laragon\\www\\com.p2511500005.mahasiswa\\app\\build\\intermediates\\dex\\debug\\mergeExtDexDebug\\classes2.dex
 path.0=classes.dex
 path.1=0/classes.dex
 path.2=2/classes.dex

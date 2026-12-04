@@ -14,7 +14,7 @@ import com.p2511500005.mahasiswa.model.Mahasiswa
 import com.p2511500005.mahasiswa.model.MahasiswaRequest
 import kotlinx.coroutines.launch
 
-class REditMahasiswaActivity : AppCompatActivity() {
+class EditMahasiswaActivity : AppCompatActivity() {
 
     private lateinit var binding: ActivityEditMahasiswaBinding
     private var mahasiswaId: Int = -1
