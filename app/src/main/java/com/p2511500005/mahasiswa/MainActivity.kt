@@ -2,7 +2,7 @@ package com.p2511500005.mahasiswa
 
 import android.app.Activity
 import android.content.Intent
-import android.graphics.Color
+import android.content.res.ColorStateList
 import android.os.Bundle
 import android.view.View
 import android.widget.Toast
@@ -22,8 +22,8 @@ class MainActivity : AppCompatActivity() {
     private lateinit var binding: ActivityMainBinding
     private lateinit var adapter: MahasiswaAdapter
 
-    private val warnaHijau = Color.parseColor("#2E7D32")
-    private val warnaMerah = Color.parseColor("#C62828")
+    private var modeTroubleshoot = false
+    private var statusWarna = Tema.HIJAU
 
     // Tambah (P11): jika RESULT_OK, data baru sudah tersimpan -> refresh list
     private val tambahLauncher = registerForActivityResult(
@@ -70,6 +70,33 @@ class MainActivity : AppCompatActivity() {
             binding.etSearch.text?.clear()
             loadData()
         }
+        binding.btnTroubleshoot.setOnClickListener {
+            modeTroubleshoot = !modeTroubleshoot
+            terapkanTema()
+        }
+    }
+
+    // Mode troubleshooting: latar kuning, teks merah. Data dan fungsi tetap sama.
+    private fun terapkanTema() {
+        val latar = if (modeTroubleshoot) Tema.KUNING else Tema.PUTIH
+        val teks = if (modeTroubleshoot) Tema.MERAH else Tema.HITAM
+        val tombol = if (modeTroubleshoot) Tema.KUNING_MUDA else Tema.UNGU_MUDA
+
+        binding.root.setBackgroundColor(latar)
+
+        listOf(binding.tvJudul, binding.tvEmpty, binding.etSearch).forEach {
+            it.setTextColor(teks)
+        }
+
+        listOf(binding.btnTambah, binding.btnCari, binding.btnReset, binding.btnTroubleshoot).forEach {
+            it.setTextColor(teks)
+            it.backgroundTintList = ColorStateList.valueOf(tombol)
+        }
+
+        binding.btnTroubleshoot.text = if (modeTroubleshoot) "Mode Normal" else "Mode Troubleshooting"
+        binding.tvConnectionStatus.setTextColor(if (modeTroubleshoot) Tema.MERAH else statusWarna)
+
+        adapter.setTroubleshootMode(modeTroubleshoot)
     }
 
     private fun refreshList() {
@@ -95,12 +122,12 @@ class MainActivity : AppCompatActivity() {
                             "Tidak ditemukan untuk \"$keyword\""
                         }
                     }
-                    setStatus("Status: Terhubung (${hasil.data.size} data)", warnaHijau)
+                    setStatus("Status: Terhubung (${hasil.data.size} data)", Tema.HIJAU)
                 }
                 is HasilApi.Gagal -> {
                     binding.tvEmpty.visibility = View.VISIBLE
                     binding.tvEmpty.text = "Gagal memuat data"
-                    setStatus("Status: ${hasil.pesan}", warnaMerah)
+                    setStatus("Status: ${hasil.pesan}", Tema.MERAH)
                 }
             }
 
@@ -168,6 +195,7 @@ class MainActivity : AppCompatActivity() {
 
     private fun setStatus(teks: String, warna: Int) {
         binding.tvConnectionStatus.text = teks
-        binding.tvConnectionStatus.setTextColor(warna)
+        statusWarna = warna
+        binding.tvConnectionStatus.setTextColor(if (modeTroubleshoot) Tema.MERAH else warna)
     }
 }

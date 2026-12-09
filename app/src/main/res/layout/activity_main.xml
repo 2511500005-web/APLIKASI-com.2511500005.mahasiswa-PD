@@ -28,7 +28,6 @@
             android:text="Tambah" />
     </LinearLayout>
 
-    <!-- Status koneksi (dari P09, tetap dipertahankan) -->
     <TextView
         android:id="@+id/tvConnectionStatus"
         android:layout_width="match_parent"
@@ -37,7 +36,15 @@
         android:text="Status: Belum terhubung"
         android:textStyle="bold" />
 
-    <!-- Search: dipakai untuk GET ?search= -->
+    <!-- Tombol mode troubleshooting -->
+    <Button
+        android:id="@+id/btnTroubleshoot"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="Mode Troubleshooting" />
+
+    <!-- Search: GET ?search= -->
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
